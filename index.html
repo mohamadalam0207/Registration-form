@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+
+    <!-- DESIGN 1: REGISTRATION FORM -->
+    <section class="form-wrap">
+      <form class="reg-form" action="#" method="post">
+        <h1 class="reg-title">Registration Form</h1>
+
+        <div class="reg-body">
+          <div class="row">
+            <div class="field">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" name="first-name">
+            </div>
+            <div class="field">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" name="last-name">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email">
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="city">City</label>
+              <select id="city" name="city">
+                <option>London</option>
+                <option>Manila</option>
+                <option>New York</option>
+                <option>Tokyo</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="country">Country</label>
+              <select id="country" name="country">
+                <option>India</option>
+                <option>Philippines</option>
+                <option>United Kingdom</option>
+                <option>United States</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="start-btn">Get Started</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+</body>
+</html>
